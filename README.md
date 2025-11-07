@@ -58,6 +58,7 @@ Antes de ejecutar el script, debes realizar un paso de configuración manual:
 
 El script espera que organices tus archivos `.pcapng` en una estructura de carpetas específica. El script `analisis_pcap.py` debe estar en la carpeta raíz del proyecto.
 
+```
 / (directorio raíz del proyecto)
 ├── analisis_pcap.py             <-- El script principal
 |
@@ -75,6 +76,7 @@ El script espera que organices tus archivos `.pcapng` en una estructura de carpe
     ├── wireguard-test-01.pcapng
     ├── wireguard-test-02.pcapng
     └── ...
+```
 
     Si tus carpetas tienen nombres diferentes, deberás actualizar la lista `carpetas_escenarios` dentro de la función `main()` en el script.
 
